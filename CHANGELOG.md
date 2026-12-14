@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [v5.3.4](https://github.com/Xeyos88/HyVueGantt/tree/v5.3.4) (2026-12-14)
+
+[Full Changelog](https://github.com/Xeyos88/HyVueGantt/compare/v5.3.3...v5.3.4)
+
+
+
+**🐛 Fix:**
+
+- **deps:** patch vulnerable dependencies and raise minimum peer versions
+
 ## [v5.3.3](https://github.com/Xeyos88/HyVueGantt/tree/v5.3.3) (2026-10-21)
 
 [Full Changelog](https://github.com/Xeyos88/HyVueGantt/compare/v5.3.2...v5.3.3)
