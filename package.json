@@ -1,6 +1,6 @@
 {
   "name": "hy-vue-gantt",
-  "version": "5.3.3",
+  "version": "5.3.4",
   "description": "Evolution of vue-ganttastic package",
   "author": "Eugenio Topa (@Xeyos88)",
   "scripts": {
@@ -38,6 +38,7 @@
     "@rushstack/eslint-patch": "^1.2.0",
     "@semantic-release/changelog": "^6.0.3",
     "@semantic-release/git": "^10.0.1",
+    "@semantic-release/npm": "file:scripts/disable-npm-plugin",
     "@senojs/rollup-plugin-style-inject": "^0.2.3",
     "@tsconfig/node24": "^24.0.5",
     "@types/lodash-es": "^4.17.12",
@@ -46,29 +47,36 @@
     "@types/postcss-preset-env": "^7.7.0",
     "@types/xml2js": "^0.4.14",
     "@vitejs/plugin-vue": "^6.0.4",
-    "@vitest/coverage-v8": "^5.0.2",
-    "@vitest/ui": "^5.0.2",
+    "@vitest/coverage-v8": "^5.0.5",
+    "@vitest/ui": "^5.0.5",
     "@vue/eslint-config-prettier": "^10.1.0",
     "@vue/eslint-config-typescript": "^14.1.4",
-    "@vue/test-utils": "^2.4.6",
+    "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.8.1",
     "conventional-changelog-conventionalcommits": "^9.1.0",
     "eslint": "^9.16.0",
     "eslint-plugin-vue": "^10.7.0",
     "jsdom": "^28.0.0",
-    "npm-run-all": "^4.1.5",
     "postcss": "^8.5.28",
     "postcss-preset-env": "^11.1.2",
     "prettier": "^3.4.1",
     "rollup-plugin-visualizer": "^6.0.5",
-    "semantic-release": "^25.0.3",
-    "terser": "^5.37.0",
+    "semantic-release": "^25.0.9",
+    "terser": "^5.51.3",
     "typescript": "^5.9.3",
-    "vite": "^7.3.1",
-    "vite-plugin-dts": "^4.5.0",
+    "vite": "^7.3.7",
     "vitepress": "^2.0.0-alpha.18",
-    "vitest": "^5.0.2",
+    "vitest": "^5.0.5",
     "vue-tsc": "^3.2.4"
+  },
+  "overrides": {
+    "js-beautify@2": {
+      "editorconfig": "^4.0.3",
+      "glob": "^15.0.3"
+    },
+    "semantic-release": {
+      "@semantic-release/npm": "$@semantic-release/npm"
+    }
   },
   "peerDependencies": {
     "@fortawesome/free-brands-svg-icons": "^7.1.0",
@@ -79,11 +87,11 @@
     "date-holidays": "^3.23.14",
     "dayjs": "^1.11.13",
     "html2canvas": "^1.4.1",
-    "jspdf": "^4.1.0",
-    "lodash-es": "^4.17.21",
+    "jspdf": "^4.2.1",
+    "lodash-es": "^4.18.0",
     "papaparse": "^5.5.2",
-    "uuid": "^13.0.0",
-    "vue": "^3.5.13",
+    "uuid": "^13.0.1",
+    "vue": "^3.5.42",
     "@e965/xlsx": "^0.20.3"
   },
   "homepage": "https://xeyos88.github.io/HyVueGantt/",

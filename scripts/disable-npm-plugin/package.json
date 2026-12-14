@@ -1,0 +1,7 @@
+{
+  "name": "hy-vue-gantt-disable-npm-plugin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js"
+}
