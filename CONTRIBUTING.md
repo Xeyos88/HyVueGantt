@@ -159,6 +159,8 @@ Examples:
 
 ## Release Process
 
+GitHub Actions runs `npm publish` separately. The npm override for `semantic-release` replaces its unused `@semantic-release/npm` dependency with a local guard to avoid installing a second copy of the npm CLI and its bundled dependencies. The guard stops the release if the plugin is enabled by mistake. Remove the override and local dependency together if the upstream plugin becomes optional.
+
 1. Integrate changes into `develop` and wait for its CI pipeline to pass.
 2. Use Conventional Commits with a space after the colon, such as `fix: correct row rendering`. The release rules select a patch for fixes, a minor for features, and a major for breaking changes. Refactoring alone does not trigger a release.
 3. Update the package version manually to match the next semantic release, for example `npm version 5.3.2 --no-git-tag-version`, and commit both `package.json` and `package-lock.json`. A `chore` version bump alone does not trigger a release; the changes must include a release-triggering commit.

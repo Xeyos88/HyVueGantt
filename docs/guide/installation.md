@@ -6,7 +6,7 @@ This guide will help you install and setup HyVue Gantt in your Vue 3 project.
 
 Before installing HyVue Gantt, ensure your project meets these prerequisites:
 
-- Vue 3.5+ or higher
+- Vue 3.5.42 or later in the Vue 3 series
 - TypeScript 5.0 or higher (recommended but optional)
 - Node.js 24.x for developing and building this repository. Applications consuming the library should follow their build tool's Node.js requirements.
 - npm bundled with Node.js, or another compatible package manager
@@ -16,21 +16,27 @@ Before installing HyVue Gantt, ensure your project meets these prerequisites:
 HyVue Gantt relies on the following peer dependencies:
 
 ```json
-"peerDependencies": {
-  "@fortawesome/free-brands-svg-icons": "^6.7.1",
-  "@fortawesome/free-regular-svg-icons": "^6.7.1",
-  "@fortawesome/free-solid-svg-icons": "^6.7.1",
-  "@fortawesome/vue-fontawesome": "^3.0.8",
-  "@vueuse/core": "^12.0.0",
-  "date-holidays": "^3.23.14",
-  "dayjs": "^1.11.13",
-  "lodash-es": "^4.17.21",
-  "uuid": "^11.0.5",
-  "vue": "^3.5.13"
+{
+  "peerDependencies": {
+    "@e965/xlsx": "^0.20.3",
+    "@fortawesome/free-brands-svg-icons": "^7.1.0",
+    "@fortawesome/free-regular-svg-icons": "^7.1.0",
+    "@fortawesome/free-solid-svg-icons": "^7.1.0",
+    "@fortawesome/vue-fontawesome": "^3.0.8",
+    "@vueuse/core": "^14.2.0",
+    "date-holidays": "^3.23.14",
+    "dayjs": "^1.11.13",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lodash-es": "^4.18.0",
+    "papaparse": "^5.5.2",
+    "uuid": "^13.0.1",
+    "vue": "^3.5.42"
+  }
 }
 ```
 
-These dependencies will be installed automatically when you install HyVue Gantt, but you should be aware of them if you need to manage version conflicts or if you already use some of these libraries.
+npm installs missing peers automatically. When upgrading an existing application, check its own lockfile with `npm audit --omit=dev`. If it still pins older versions of `dompurify`, `moment` or `source-map-js`, run `npm update dompurify moment source-map-js` in the application.
 
 ## Installation Methods
 
